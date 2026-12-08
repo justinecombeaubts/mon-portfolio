@@ -32,7 +32,7 @@
     "items": [
       { "name": "Git / GitHub", "level": "projet", "proof": ["Tous les projets"] },
       { "name": "Vercel (déploiement, serverless, Blob)", "level": "projet", "proof": ["Route 35", "Les recettes de maman", "Agenda des sorties", "NoXi Tracker"] },
-      { "name": "Kotlin / Jetpack Compose (Android)", "level": "projet", "proof": ["NocSport", "Mon Amour", "Mon Cycle", "Mon Horloge", "Mon Inventaire"] },
+      { "name": "Kotlin / Jetpack Compose (Android)", "level": "projet", "proof": ["NocSport", "Mon Amour", "Mon Cycle"] },
       { "name": "Capacitor / PWA (Android)", "level": "projet", "proof": ["Agenda des sorties"] }
     ]
   },
