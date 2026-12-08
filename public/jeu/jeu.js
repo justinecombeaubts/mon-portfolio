@@ -1,5 +1,5 @@
 // Justine Quest : moteur de plateforme minimal (canvas 384×208, pixel art dessiné en code).
-import { NIVEAUX, TILE, genererNiveau, rang, remplir } from './niveaux.js';
+import { NIVEAUX, TILE, G, SAUT, genererNiveau, rang, remplir } from './niveaux.js';
 
 const $ = (s) => document.querySelector(s);
 const cv = $('#jeu'), ctx = cv.getContext('2d');
@@ -64,7 +64,7 @@ function collision(x, y, w, h) {
 }
 
 // ---------- Physique ----------
-const PW = 10, PH = 16, G = 0.35, SAUT = -5.7, VMAX = 1.7;
+const PW = 10, PH = 16, VMAX = 2.1;
 function update() {
   t++;
   const j = joueur;
