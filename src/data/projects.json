@@ -55,11 +55,18 @@
       }
     ],
     "image": "/images/logos/coc-carpe-diem.webp",
-    "accent": "#4a2c16",
+    "accent": "#895b2d",
     "screenshot": "/images/projets/coc.jpg",
     "featured": true,
     "links": {
       "demo": "https://coc-dashboard-beta.vercel.app/"
+    },
+    "palette": {
+      "a": "#664422",
+      "b": "#1e140a",
+      "line": "#d0bdab",
+      "node": "#191008",
+      "ink": "#e1d6cb"
     }
   },
   {
@@ -297,12 +304,19 @@
         "alt": "Slide 8 du carrousel de présentation de ColibrIA"
       }
     ],
-    "accent": "#1d182e",
+    "accent": "#3a3f8f",
     "featured": true,
     "links": {
       "presentation": "/projets/ColibrIA-presentation.pdf"
     },
-    "privateNote": "Code disponible sur demande"
+    "privateNote": "Code disponible sur demande",
+    "palette": {
+      "a": "#31367a",
+      "b": "#0f1024",
+      "line": "#b0b2d2",
+      "node": "#0a0b1a",
+      "ink": "#cecfe3"
+    }
   },
   {
     "id": "nox",
@@ -447,9 +461,16 @@
         "placeholder": true
       }
     ],
-    "accent": "#1b1f3b",
+    "accent": "#3a2a8a",
     "links": {},
-    "todo": "Ajouter links.code (dépôt GitHub) quand il sera public. Aucune démo en ligne pour un bot. Remplacer les 3 captures placeholder de gallery."
+    "todo": "Ajouter links.code (dépôt GitHub) quand il sera public. Aucune démo en ligne pour un bot. Remplacer les 3 captures placeholder de gallery.",
+    "palette": {
+      "a": "#312475",
+      "b": "#0f0b23",
+      "line": "#7fe7f5",
+      "node": "#0a0819",
+      "ink": "#cecae2"
+    }
   },
   {
     "id": "alerte-dealabs",
@@ -500,8 +521,15 @@
       }
     ],
     "image": "/images/logos/alerte-dealabs.webp",
-    "accent": "#5865f2",
-    "links": {}
+    "accent": "#aa3b57",
+    "links": {},
+    "palette": {
+      "a": "#802c41",
+      "b": "#250d13",
+      "line": "#ddb1bc",
+      "node": "#1f0b10",
+      "ink": "#eaced5"
+    }
   },
   {
     "id": "terre-et-feu",
@@ -583,8 +611,15 @@
         "wide": true
       }
     ],
-    "accent": "#a8471f",
-    "links": {}
+    "accent": "#a44323",
+    "links": {},
+    "palette": {
+      "a": "#7b321a",
+      "b": "#240f08",
+      "line": "#dbb4a7",
+      "node": "#1e0c06",
+      "ink": "#e8d0c8"
+    }
   },
   {
     "id": "edustudy-hub",
@@ -641,11 +676,18 @@
       }
     ],
     "image": "/images/logos/edustudy-hub.webp",
-    "accent": "#ffd3b0",
+    "accent": "#dea4ba",
     "screenshot": "/images/projets/edustudy.jpg",
     "featured": true,
     "links": {
       "demo": "https://edustudy-hub.vercel.app/"
+    },
+    "palette": {
+      "a": "#e6c4d1",
+      "b": "#f0d6e0",
+      "line": "#7a5a67",
+      "node": "#f0dbe3",
+      "ink": "#59414b"
     }
   },
   {
@@ -704,10 +746,17 @@
       }
     ],
     "image": "/images/logos/data-lab.webp",
-    "accent": "#48151C",
+    "accent": "#123a48",
     "featured": true,
     "links": {
       "code": "https://github.com/justinecombeaubts/data-lab"
+    },
+    "palette": {
+      "a": "#0f313d",
+      "b": "#050f12",
+      "line": "#7ee0b5",
+      "node": "#030a0d",
+      "ink": "#c4ced1"
     }
   },
   {
@@ -760,11 +809,18 @@
       }
     ],
     "image": "/images/logos/veille-et-co.webp",
-    "accent": "#5865F2",
+    "accent": "#da7b2f",
     "featured": true,
     "links": {
       "code": "https://github.com/noxi-tech-fr/veille-ia-digest",
       "demo": "https://discord.gg/jHpq4nS7bb"
+    },
+    "palette": {
+      "a": "#a45c23",
+      "b": "#301b0a",
+      "line": "#f0caac",
+      "node": "#271608",
+      "ink": "#f6decb"
     }
   },
   {
@@ -815,11 +871,18 @@
       }
     ],
     "image": "/images/logos/noxi-tracker.webp",
-    "accent": "#241719",
+    "accent": "#9366cb",
     "featured": true,
     "links": {
       "demo": "https://noxi-tracker.vercel.app/?demo",
       "code": "https://github.com/noxi-tech-fr/noxi-tracker"
+    },
+    "palette": {
+      "a": "#6e4d98",
+      "b": "#20162d",
+      "line": "#d4c2ea",
+      "node": "#1a1225",
+      "ink": "#e4d9f2"
     }
   },
   {
@@ -870,11 +933,18 @@
       }
     ],
     "image": "/images/logos/noxi-insights.webp",
-    "accent": "#C9A6A0",
+    "accent": "#93aaa7",
     "featured": true,
     "links": {
       "demo": "https://analyse-reseaux-ia.vercel.app",
       "code": "https://github.com/noxi-tech-fr/analyse-reseaux-ia"
+    },
+    "palette": {
+      "a": "#d3d8d7",
+      "b": "#ced9d7",
+      "line": "#515e5c",
+      "node": "#e4e7e6",
+      "ink": "#3b4443"
     }
   },
   {
@@ -900,10 +970,17 @@
       "Progression synchronisée entre téléphone et ordinateur sans compte ni mot de passe, avec un code haché côté serveur."
     ],
     "image": "/images/logos/route-35.webp",
-    "accent": "#11141b",
+    "accent": "#2f7fd0",
     "screenshot": "/images/projets/route35.jpg",
     "links": {
       "demo": "https://route35.vercel.app/"
+    },
+    "palette": {
+      "a": "#286cb1",
+      "b": "#0c2034",
+      "line": "#acccec",
+      "node": "#081725",
+      "ink": "#cbdff3"
     }
   },
   {
@@ -929,10 +1006,17 @@
       "Démo visiteur 100 % locale avec données fictives : on peut tout essayer sans exposer de vrais agendas."
     ],
     "image": "/images/logos/agenda-sorties.webp",
-    "accent": "#f5efe6",
+    "accent": "#e0a19d",
     "screenshot": "/images/projets/agenda.jpg",
     "links": {
       "demo": "https://agenda-sorties.vercel.app/?demo"
+    },
+    "palette": {
+      "a": "#e4c2c0",
+      "b": "#f1d5d3",
+      "line": "#7b5856",
+      "node": "#eedad9",
+      "ink": "#5a403f"
     }
   },
   {
@@ -958,8 +1042,15 @@
       "Aucun compte, aucun réseau : toutes les données restent sur le téléphone."
     ],
     "image": "/images/logos/noc-sport.webp",
-    "accent": "#1f0d12",
-    "links": {}
+    "accent": "#2a3a12",
+    "links": {},
+    "palette": {
+      "a": "#24310f",
+      "b": "#0b0f05",
+      "line": "#b8f03c",
+      "node": "#080a03",
+      "ink": "#cacec4"
+    }
   },
   {
     "id": "mon-cycle",
@@ -984,8 +1075,15 @@
       "Calcul du cycle couvert par des tests unitaires."
     ],
     "image": "/images/logos/mon-cycle.webp",
-    "accent": "#2a1418",
-    "links": {}
+    "accent": "#da9999",
+    "links": {},
+    "palette": {
+      "a": "#edcfcd",
+      "b": "#eed1d1",
+      "line": "#785454",
+      "node": "#f4e2e0",
+      "ink": "#573d3d"
+    }
   },
   {
     "id": "mon-horloge",
@@ -1009,8 +1107,15 @@
       "Logique des alarmes (prochaine occurrence, répétitions) couverte par des tests."
     ],
     "image": "/images/logos/mon-horloge.webp",
-    "accent": "#24101a",
-    "links": {}
+    "accent": "#2e6474",
+    "links": {},
+    "palette": {
+      "a": "#275563",
+      "b": "#0c191d",
+      "line": "#f1c77a",
+      "node": "#081215",
+      "ink": "#cbd8dc"
+    }
   },
   {
     "id": "mon-inventaire",
@@ -1034,8 +1139,15 @@
       "Recherche dans tous les champs, étiquettes et notes."
     ],
     "image": "/images/logos/mon-inventaire.webp",
-    "accent": "#2a1418",
-    "links": {}
+    "accent": "#1f5ed6",
+    "links": {},
+    "palette": {
+      "a": "#1a50b6",
+      "b": "#081836",
+      "line": "#a5bfef",
+      "node": "#061127",
+      "ink": "#c7d7f5"
+    }
   },
   {
     "id": "vampire-alchemist",
@@ -1059,8 +1171,15 @@
       "Une seule base de code pour le web (PWA hors ligne) et l'APK Android."
     ],
     "image": "/images/logos/vampire-alchemist.webp",
-    "accent": "#1a0a0e",
-    "links": {}
+    "accent": "#711f23",
+    "links": {},
+    "palette": {
+      "a": "#55181a",
+      "b": "#190708",
+      "line": "#c6a6a7",
+      "node": "#140606",
+      "ink": "#dbc7c8"
+    }
   },
   {
     "id": "mon-amour",
@@ -1084,8 +1203,15 @@
       "Aucun secret dans le code : identifiants Supabase et compte de service Firebase restent hors du dépôt."
     ],
     "image": "/images/logos/mon-amour.webp",
-    "accent": "#3b1f1a",
-    "links": {}
+    "accent": "#d2746e",
+    "links": {},
+    "palette": {
+      "a": "#f7e2da",
+      "b": "#ebc0be",
+      "line": "#73403c",
+      "node": "#faede8",
+      "ink": "#542e2c"
+    }
   },
   {
     "id": "le-chat-ivre",
@@ -1110,10 +1236,17 @@
       "Site en ligne, pensé pour le mobile : carte, galerie, réservation et itinéraire au même endroit."
     ],
     "image": "/images/logos/le-chat-ivre.webp",
-    "accent": "#0a5c5c",
+    "accent": "#7e3027",
     "screenshot": "/images/projets/chat.jpg",
     "links": {
       "demo": "https://le-chat-ivre.vercel.app/"
+    },
+    "palette": {
+      "a": "#5f241d",
+      "b": "#1c0b09",
+      "line": "#ccaca9",
+      "node": "#170907",
+      "ink": "#dfcbc9"
     }
   },
   {
@@ -1139,12 +1272,19 @@
       "« Mon frigo » : des idées de recettes à partir de ce qu'on a sous la main."
     ],
     "image": "/images/logos/recettes-famille.webp",
-    "accent": "#b75d39",
+    "accent": "#d19c76",
     "screenshot": "/images/projets/recettes.jpg",
     "featured": true,
     "links": {
       "demo": "https://les-recettes-famille.vercel.app/",
       "code": "https://github.com/justinecombeaubts/recettes-famille"
+    },
+    "palette": {
+      "a": "#e0c0a9",
+      "b": "#ead3c1",
+      "line": "#735641",
+      "node": "#ecd8ca",
+      "ink": "#543e2f"
     }
   }
 ]

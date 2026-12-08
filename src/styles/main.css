@@ -1007,8 +1007,20 @@ strong {
   height: 100%;
   overflow: hidden;
   container-type: inline-size;
+  /* couleurs propres au projet (palette tirée du logo) : réseau, motifs et étapes les reprennent */
+  --champagne: var(--art-line, #c9a6a0);
+  --noir: var(--art-node, #241719);
+  --muted-dark: var(--art-ink, #c9a6a0);
   color: var(--champagne);
-  background: radial-gradient(90% 120% at 50% 0%, #5a1d26 0%, var(--bordeaux) 50%, var(--noir) 100%);
+  background: radial-gradient(90% 120% at 50% 0%, var(--art-a, #5a1d26) 0%, color-mix(in srgb, var(--art-a, #5a1d26) 40%, var(--art-b, #241719)) 55%, var(--art-b, #241719) 100%);
+}
+/* copie floutée du logo derrière la scène */
+.art-backdrop {
+  position: absolute;
+  inset: -15%;
+  background: center 35% / 55% no-repeat;
+  filter: blur(6cqw) saturate(1.4);
+  opacity: 0.6;
 }
 .art-glow {
   position: absolute;
@@ -1054,7 +1066,7 @@ strong {
   aspect-ratio: 1;
   translate: -50% -50%;
   border-radius: 22%;
-  box-shadow: 0 0 0 1px rgba(201, 166, 160, 0.45), 0 0 0 2.2cqw rgba(201, 166, 160, 0.07), 0 3cqw 6cqw -1cqw rgba(0, 0, 0, 0.55);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--champagne) 45%, transparent), 0 0 0 2.2cqw color-mix(in srgb, var(--champagne) 8%, transparent), 0 3cqw 6cqw -1cqw rgba(0, 0, 0, 0.55);
 }
 .art-logo img {
   width: 100%;
@@ -1076,7 +1088,7 @@ strong {
   font-size: max(9px, 1.7cqw);
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: var(--champagne);
+  color: var(--art-ink, var(--champagne));
 }
 .art-sparkle {
   position: absolute;
@@ -1114,7 +1126,7 @@ strong {
   right: 3cqw;
   top: 50%;
   height: 1px;
-  background: linear-gradient(90deg, transparent, var(--champagne) 50%, transparent) no-repeat -30% 0 / 30% 100%, rgba(201, 166, 160, 0.4);
+  background: linear-gradient(90deg, transparent, var(--champagne) 50%, transparent) no-repeat -30% 0 / 30% 100%, color-mix(in srgb, var(--champagne) 40%, transparent);
   animation: art-pulse 3.5s linear infinite;
 }
 @keyframes art-pulse {
@@ -1128,7 +1140,7 @@ strong {
   place-items: center;
   width: 6.4cqw;
   aspect-ratio: 1;
-  border: 1px solid rgba(201, 166, 160, 0.6);
+  border: 1px solid color-mix(in srgb, var(--champagne) 60%, transparent);
   border-radius: 50%;
   background: var(--noir);
   color: var(--champagne);
@@ -1137,7 +1149,7 @@ strong {
 .art-node[data-kind='ai'] {
   background: var(--champagne);
   color: var(--noir);
-  box-shadow: 0 0 0 1.2cqw rgba(201, 166, 160, 0.14);
+  box-shadow: 0 0 0 1.2cqw color-mix(in srgb, var(--champagne) 14%, transparent);
 }
 .art-node[data-kind='human'] {
   border-style: dashed;

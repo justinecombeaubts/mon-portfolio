@@ -35,6 +35,16 @@ const MOTIFS = {
     <circle cx="113" cy="31" r="1.3" class="dot"/>`,
 };
 
+// Chaque projet a sa propre ambiance, tirée des couleurs de son logo (palette dans projects.json).
+function paletteVars(project) {
+  const p = project.palette || {};
+  const vars = { '--accent': project.accent || '#48151C', '--art-a': p.a, '--art-b': p.b, '--art-line': p.line, '--art-node': p.node, '--art-ink': p.ink };
+  return Object.entries(vars)
+    .filter(([, v]) => v)
+    .map(([k, v]) => `${k}:${v}`)
+    .join(';');
+}
+
 export function renderProjectArt(project, { loading = 'lazy' } = {}) {
   const flow =
     project.category === 'ia-automation' && project.workflow?.length
@@ -43,7 +53,8 @@ export function renderProjectArt(project, { loading = 'lazy' } = {}) {
           .join('')}</span>`
       : `<span class="art-stack mono">${project.stack.slice(0, 3).join(' · ')}</span>`;
   return `
-    <span class="art art--${project.category}" style="--accent:${project.accent || '#48151C'}" role="img" aria-label="Visuel du projet ${project.title}">
+    <span class="art art--${project.category}" style="${paletteVars(project)}" role="img" aria-label="Visuel du projet ${project.title}">
+      <span class="art-backdrop" aria-hidden="true" style="background-image:url('${project.image}')"></span>
       <span class="art-glow" aria-hidden="true"></span>
       ${renderNetwork({ seed: hash(project.id), count: 16, width: 1600, height: 1000, className: 'art-network' })}
       <svg class="art-motif" viewBox="0 0 160 100" aria-hidden="true" focusable="false">${MOTIFS[project.category] || ''}</svg>
