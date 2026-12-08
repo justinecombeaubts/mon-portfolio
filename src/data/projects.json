@@ -54,7 +54,7 @@
         "detail": "Alertes et rapport hebdo"
       }
     ],
-    "image": "/images/coc-icon.svg",
+    "image": "/images/logos/coc-carpe-diem.webp",
     "accent": "#4a2c16",
     "screenshot": "/images/projets/coc.jpg",
     "featured": true,
@@ -259,7 +259,7 @@
         "detail": "31 salons, résumé en français"
       }
     ],
-    "image": "/images/colibria-icon.webp",
+    "image": "/images/logos/colibria.webp",
     "imageAlt": "Logo ColibrIA : un colibri doré aux ailes irisées devant un croissant de lune",
     "banner": "/images/colibria/banniere.webp",
     "bannerAlt": "ColibrIA, veille IA, dev et automatisation",
@@ -427,7 +427,7 @@
         "detail": "Prêt en une commande"
       }
     ],
-    "image": "/images/nox-icon.svg",
+    "image": "/images/logos/nox.webp",
     "imageAlt": "Logo NoX : un croissant de lune et l'arborescence d'un serveur",
     "gallery": [
       {
@@ -499,7 +499,7 @@
         "detail": "Titre + lien du deal"
       }
     ],
-    "image": "/images/alerte-dealabs-icon.svg",
+    "image": "/images/logos/alerte-dealabs.webp",
     "accent": "#5865f2",
     "links": {}
   },
@@ -560,7 +560,7 @@
         "detail": "Question ou échec : la gérante agit"
       }
     ],
-    "image": "/images/terre-et-feu-icon.svg",
+    "image": "/images/logos/terre-et-feu.webp",
     "screenshot": "/images/projets/terre-et-feu.jpg",
     "gallery": [
       {
@@ -584,64 +584,6 @@
       }
     ],
     "accent": "#a8471f",
-    "links": {}
-  },
-  {
-    "id": "marketing-assistant",
-    "category": "ia-automation",
-    "title": "Assistant Marketing IA",
-    "tagline": "Prototype d'analyse marketing piloté par IA, calculs garantis exacts",
-    "year": "2026",
-    "status": "Étude de cas · Vaultinum",
-    "context": "Dans le cadre d'une étude de cas Vaultinum : des KPI marketing dispersés dans un classeur Excel doivent être lus et commentés rapidement, sans jamais prendre le risque qu'une IA se trompe dans les chiffres.",
-    "solution": "Application Streamlit qui normalise les données (Pandas + Decimal), calcule les variations MoM/YoY dans une couche Python contrôlée, puis confie uniquement la restitution et le chat à un LLM interchangeable (OpenAI, Gemini ou Claude) via sortie structurée : le modèle sélectionne des faits déjà calculés, il n'en invente ni n'en calcule aucun. Architecture cible proposée : n8n + PostgreSQL + dbt Core.",
-    "stack": [
-      "Python",
-      "Streamlit",
-      "Pandas",
-      "OpenAI / Gemini / Claude API",
-      "Sortie structurée",
-      "n8n (architecture cible)"
-    ],
-    "impact": [
-      "Zéro chiffre calculé par le LLM : toutes les variations MoM/YoY viennent d'un code Python contrôlé, donc reproductibles.",
-      "Fournisseur d'IA interchangeable (OpenAI, Gemini ou Claude) sans toucher aux calculs.",
-      "Architecture cible proposée (n8n + PostgreSQL + dbt Core) pour passer du prototype à une version industrialisée."
-    ],
-    "workflow": [
-      {
-        "kind": "source",
-        "icon": "fa-file-excel",
-        "label": "Classeur Excel",
-        "detail": "KPI marketing"
-      },
-      {
-        "kind": "process",
-        "icon": "fa-table",
-        "label": "Pandas + Decimal",
-        "detail": "Normalisation des données"
-      },
-      {
-        "kind": "process",
-        "icon": "fa-calculator",
-        "label": "Calculs Python",
-        "detail": "Variations MoM / YoY"
-      },
-      {
-        "kind": "ai",
-        "icon": "fa-wand-magic-sparkles",
-        "label": "LLM",
-        "detail": "Choisit des faits déjà calculés"
-      },
-      {
-        "kind": "output",
-        "icon": "fa-comments",
-        "label": "Restitution + chat",
-        "detail": "Le LLM ne calcule rien"
-      }
-    ],
-    "image": "/images/marketing-assistant-icon.svg",
-    "accent": "#241748",
     "links": {}
   },
   {
@@ -698,12 +640,241 @@
         "detail": "Coin Study filtrable par UE"
       }
     ],
-    "image": "/images/edustudy-hub-icon.svg",
+    "image": "/images/logos/edustudy-hub.webp",
     "accent": "#ffd3b0",
     "screenshot": "/images/projets/edustudy.jpg",
     "featured": true,
     "links": {
       "demo": "https://edustudy-hub.vercel.app/"
+    }
+  },
+  {
+    "id": "data-lab",
+    "category": "ia-automation",
+    "title": "DataLab · Veille automatisée",
+    "tagline": "Veille sécurité, RGPD et versions pour le pôle data d'un groupe bancaire",
+    "year": "2026",
+    "status": "Mission client B3 · Cheffe de projet",
+    "automations": 1,
+    "context": "Mission client en équipe de 4 au Bachelor B3 (Digital Campus) : DataLab, le pôle data d'un grand groupe bancaire, veut savoir chaque matin si une faille, une alerte RGPD ou une rupture de compatibilité touche pandas, numpy ou scikit-learn, sans bruit.",
+    "solution": "Script Node.js planifié par GitHub Actions. Un fichier profile.md, modifiable par le client sans toucher au code, définit les sources et la consigne. Les flux RSS des 72 dernières heures sont dédoublonnés, notés par lots de 10 par un LLM, puis validés par un schéma Zod : le titre et le lien viennent toujours du flux, jamais de l'IA. Le digest est groupé par catégorie (sécurité, conformité, versions) et publié sur une interface web GitHub Pages.",
+    "stack": [
+      "Node.js",
+      "GitHub Actions",
+      "LLM (Ollama)",
+      "Zod",
+      "RSS",
+      "GitHub Pages"
+    ],
+    "impact": [
+      "Cheffe de projet et automaticienne d'une équipe de 4, livrables L1 à L4 tenus.",
+      "Blind test de recette passé de 7/10 à 9/10 après réglage du profil.",
+      "Le client règle seul le tri via profile.md, avec un guide d'exploitation fourni."
+    ],
+    "workflow": [
+      {
+        "kind": "source",
+        "icon": "fa-rss",
+        "label": "Flux RSS",
+        "detail": "72 dernières heures"
+      },
+      {
+        "kind": "process",
+        "icon": "fa-filter",
+        "label": "Dédoublonnage",
+        "detail": "Articles déjà vus écartés"
+      },
+      {
+        "kind": "ai",
+        "icon": "fa-wand-magic-sparkles",
+        "label": "Notation IA",
+        "detail": "Par lots de 10, selon profile.md"
+      },
+      {
+        "kind": "process",
+        "icon": "fa-shield-halved",
+        "label": "Validation Zod",
+        "detail": "Réponse invalide écartée et tracée"
+      },
+      {
+        "kind": "output",
+        "icon": "fa-newspaper",
+        "label": "Digest",
+        "detail": "Sécurité > conformité > versions"
+      }
+    ],
+    "image": "/images/logos/data-lab.webp",
+    "accent": "#48151C",
+    "featured": true,
+    "links": {
+      "code": "https://github.com/justinecombeaubts/data-lab"
+    }
+  },
+  {
+    "id": "veille-et-co",
+    "category": "ia-automation",
+    "title": "Veille & Co",
+    "tagline": "Un serveur Discord ouvert à tous, alimenté chaque matin par une veille IA",
+    "year": "2026",
+    "status": "Défi 10 projets IA · Jour 1",
+    "automations": 1,
+    "context": "Suivre l'actualité de plusieurs domaines demande de lire des dizaines de sources chaque jour. Je voulais un espace où chacun reçoit seulement les sujets qui l'intéressent, résumés en quelques lignes.",
+    "solution": "Bot Node.js qui installe le serveur Discord en une commande (catégories, 18 salons, 50 flux RSS, webhooks, onboarding). Chaque matin à 7 h, GitHub Actions collecte les flux des dernières 24 h, Gemini sélectionne et résume 5 actus par salon, puis un embed est publié via le webhook du salon. Un flux en panne est ignoré et une erreur Gemini déclenche un digest de secours.",
+    "stack": [
+      "Node.js",
+      "discord.js",
+      "API Gemini",
+      "GitHub Actions",
+      "RSS",
+      "Discord Webhooks"
+    ],
+    "impact": [
+      "18 salons thématiques alimentés chaque matin, sans serveur à héberger.",
+      "Chaque membre choisit ses sujets dès l'onboarding Discord.",
+      "Fonctionne en mode dégradé : flux en panne ignoré, digest de secours si l'IA échoue."
+    ],
+    "workflow": [
+      {
+        "kind": "source",
+        "icon": "fa-clock",
+        "label": "Cron 7 h",
+        "detail": "GitHub Actions"
+      },
+      {
+        "kind": "process",
+        "icon": "fa-rss",
+        "label": "Flux RSS par salon",
+        "detail": "Filtre 24 h et doublons"
+      },
+      {
+        "kind": "ai",
+        "icon": "fa-wand-magic-sparkles",
+        "label": "Gemini",
+        "detail": "Sélection et résumé en JSON"
+      },
+      {
+        "kind": "output",
+        "icon": "fa-comments",
+        "label": "Discord",
+        "detail": "Un digest par salon"
+      }
+    ],
+    "image": "/images/logos/veille-et-co.webp",
+    "accent": "#5865F2",
+    "featured": true,
+    "links": {
+      "code": "https://github.com/noxi-tech-fr/veille-ia-digest",
+      "demo": "https://discord.gg/jHpq4nS7bb"
+    }
+  },
+  {
+    "id": "noxi-tracker",
+    "category": "ia-automation",
+    "title": "NoXi Tracker",
+    "tagline": "Suivi d'habitudes, d'humeur et de focus avec un bilan IA chaque semaine",
+    "year": "2026",
+    "status": "Défi 10 projets IA · Jour 3",
+    "context": "Les trackers d'habitudes accumulent des chiffres sans aider à en tirer quelque chose. Je voulais une appli qui transforme une semaine de données en un constat clair et une action concrète.",
+    "solution": "PWA en JavaScript vanilla : habitudes du mois, semaine, objectifs, humeur, sommeil et focus. Le code calcule les statistiques de la semaine, Gemini les met en mots dans un JSON strict sans pouvoir inventer de chiffre, et le bilan reste un brouillon tant que l'utilisatrice ne le garde pas. Les notes et le détail des tâches ne partent jamais vers l'IA. Synchronisation via Vercel Blob, hors ligne grâce au service worker.",
+    "stack": [
+      "JavaScript",
+      "PWA",
+      "Vercel Functions",
+      "Vercel Blob",
+      "API Gemini"
+    ],
+    "impact": [
+      "Bilan IA structuré : un constat, une victoire, un point de vigilance et un conseil.",
+      "Seuls les chiffres agrégés partent vers l'IA : la vie privée est préservée.",
+      "Mode démo sans compte, avec données fictives."
+    ],
+    "workflow": [
+      {
+        "kind": "source",
+        "icon": "fa-list-check",
+        "label": "Données de la semaine",
+        "detail": "Habitudes, humeur, sommeil"
+      },
+      {
+        "kind": "process",
+        "icon": "fa-calculator",
+        "label": "Le code calcule",
+        "detail": "Statistiques en JSON"
+      },
+      {
+        "kind": "ai",
+        "icon": "fa-wand-magic-sparkles",
+        "label": "Gemini restitue",
+        "detail": "Bilan en JSON strict"
+      },
+      {
+        "kind": "human",
+        "icon": "fa-user-check",
+        "label": "L'humain valide",
+        "detail": "Garder ou refaire"
+      }
+    ],
+    "image": "/images/logos/noxi-tracker.webp",
+    "accent": "#241719",
+    "featured": true,
+    "links": {
+      "demo": "https://noxi-tracker.vercel.app/?demo",
+      "code": "https://github.com/noxi-tech-fr/noxi-tracker"
+    }
+  },
+  {
+    "id": "noxi-insights",
+    "category": "ia-automation",
+    "title": "NoXi Insights",
+    "tagline": "Analyse des statistiques Instagram et LinkedIn, avec 3 actions pour la semaine",
+    "year": "2026",
+    "status": "Défi 10 projets IA · Jour 5",
+    "context": "Les exports de statistiques des réseaux sociaux sont longs à lire. Je voulais savoir rapidement quels formats, jours et créneaux marchent le mieux, et quoi faire ensuite.",
+    "solution": "On dépose ses exports CSV Instagram et LinkedIn. Le navigateur calcule le taux d'engagement par format, jour et créneau, la tendance de portée, le top 3 et le flop 3. Seules les statistiques agrégées partent vers Gemini, qui rédige un bilan et 3 actions sans citer d'autre chiffre que ceux fournis. Les fichiers ne quittent jamais le navigateur.",
+    "stack": [
+      "JavaScript",
+      "Vercel Functions",
+      "API Gemini",
+      "CSV",
+      "node --test"
+    ],
+    "impact": [
+      "Les fichiers restent dans le navigateur : seuls les agrégats partent vers l'IA.",
+      "Bilan de secours calculé par le code si l'IA ne répond pas.",
+      "Démo en un clic avec des données fictives."
+    ],
+    "workflow": [
+      {
+        "kind": "source",
+        "icon": "fa-file-csv",
+        "label": "Exports CSV",
+        "detail": "Instagram et LinkedIn"
+      },
+      {
+        "kind": "process",
+        "icon": "fa-calculator",
+        "label": "Calcul local",
+        "detail": "Engagement, top et flop"
+      },
+      {
+        "kind": "ai",
+        "icon": "fa-wand-magic-sparkles",
+        "label": "Gemini",
+        "detail": "Bilan et 3 actions"
+      },
+      {
+        "kind": "human",
+        "icon": "fa-user-check",
+        "label": "Décision",
+        "detail": "L'humain choisit"
+      }
+    ],
+    "image": "/images/logos/noxi-insights.webp",
+    "accent": "#C9A6A0",
+    "featured": true,
+    "links": {
+      "demo": "https://analyse-reseaux-ia.vercel.app",
+      "code": "https://github.com/noxi-tech-fr/analyse-reseaux-ia"
     }
   },
   {
@@ -728,7 +899,7 @@
       "Feu tricolore « prêt à réserver » : vert après 3 examens blancs d'affilée à 35/40 ou plus.",
       "Progression synchronisée entre téléphone et ordinateur sans compte ni mot de passe, avec un code haché côté serveur."
     ],
-    "image": "/images/route35-icon.svg",
+    "image": "/images/logos/route-35.webp",
     "accent": "#11141b",
     "screenshot": "/images/projets/route35.jpg",
     "links": {
@@ -757,66 +928,12 @@
       "Accès contrôlé : pas d'inscription libre, les comptes sont créés par un administrateur.",
       "Démo visiteur 100 % locale avec données fictives : on peut tout essayer sans exposer de vrais agendas."
     ],
-    "image": "/images/agenda-sorties-icon.svg",
+    "image": "/images/logos/agenda-sorties.webp",
     "accent": "#f5efe6",
     "screenshot": "/images/projets/agenda.jpg",
     "links": {
       "demo": "https://agenda-sorties.vercel.app/?demo"
     }
-  },
-  {
-    "id": "analist",
-    "category": "dev-web",
-    "title": "Analist",
-    "tagline": "Tableau de bord qui réunit les visites de tous mes sites sur une seule page",
-    "year": "2026",
-    "status": "Outil personnel",
-    "context": "Mes sites sont hébergés sur Vercel, et chacun a ses statistiques de visite dans son propre onglet. Pour savoir lequel est consulté, et d'où viennent les visiteurs, il fallait ouvrir les projets un par un, sans aucune vue d'ensemble.",
-    "solution": "Une fonction serverless Vercel liste tous les projets du compte via l'API REST de Vercel, interroge Web Analytics pour chacun en parallèle et renvoie un seul JSON agrégé. L'interface, en HTML/CSS/JavaScript sans framework ni dépendance, affiche les chiffres clés, la tendance quotidienne tous sites confondus (graphique SVG codé à la main, avec infobulle au survol), une carte par site avec sa mini-courbe, et le détail d'un site au clic : pages les plus vues, sources, pays, appareils. Périodes de 7, 14 ou 30 jours, comparées à la période précédente quand l'historique le permet. Le jeton Vercel reste côté serveur, et un code d'accès optionnel (comparé en temps constant) protège les chiffres. Thème clair/sombre aux couleurs de ce portfolio.",
-    "stack": [
-      "JavaScript",
-      "Vercel Functions (Node.js)",
-      "API REST Vercel",
-      "Web Analytics",
-      "SVG",
-      "HTML5 / CSS3"
-    ],
-    "impact": [
-      "Une seule page à ouvrir au lieu d'un onglet de statistiques par projet : tout nouveau site déployé apparaît automatiquement.",
-      "Aucune bibliothèque : les graphiques sont dessinés en SVG et le projet n'a aucune dépendance npm.",
-      "Jeton d'API jamais envoyé au navigateur, et mode démonstration avec données fictives pour travailler l'interface en local (c'est lui qui figure sur la capture)."
-    ],
-    "image": "/images/analist-icon.svg",
-    "accent": "#2a0f17",
-    "screenshot": "/images/projets/analist.jpg",
-    "links": {}
-  },
-  {
-    "id": "formes-cb",
-    "category": "dev-web",
-    "title": "Formes C.B.",
-    "tagline": "Site vitrine pour un atelier de formes de découpe à Paris, fait de ma propre initiative",
-    "year": "2026",
-    "status": "Initiative personnelle",
-    "context": "Formes C.B. est un atelier parisien qui fabrique des formes de découpe et des prototypes (emballage, PLV, imprimerie, maroquinerie). Personne ne me l'a demandé : je me suis amusée à imaginer le site vitrine que mériterait ce savoir-faire très technique, pour m'exercer sur un vrai métier avec de vraies contraintes.",
-    "solution": "Page unique en HTML/CSS/JS natif, sans framework ni dépendance. Identité visuelle inspirée du métier : fond papier, typographie Archivo + JetBrains Mono, et une illustration SVG de patron de boîte qui reprend le code couleur de l'atelier (trait rouge = coupe, pointillé bleu = rainage). Sections savoir-faire, méthode en 4 étapes, avis, contact avec appel en un clic et mentions légales intégrées. Référencement local soigné : données structurées JSON-LD « LocalBusiness », balises Open Graph avec image de partage dédiée, URL canonique. La carte Google n'est chargée qu'au clic, pour ne déposer aucun cookie tiers par défaut.",
-    "stack": [
-      "HTML5",
-      "CSS3",
-      "JavaScript",
-      "SVG",
-      "SEO local (JSON-LD)",
-      "Open Graph"
-    ],
-    "impact": [
-      "Une page légère et autonome (un seul fichier), prête à être mise en ligne sur n'importe quel hébergement.",
-      "Le vocabulaire visuel du métier (coupe, rainage, échelle) porte directement l'identité du site.",
-      "Respect de la vie privée par défaut : carte chargée à la demande, animations coupées si l'utilisateur le préfère."
-    ],
-    "image": "/images/formes-cb-icon.svg",
-    "accent": "#141414",
-    "screenshot": "/images/projets/formes-cb.jpg",
-    "links": {}
   },
   {
     "id": "noc-sport",
@@ -840,7 +957,7 @@
       "Migration de base v1 → v2 et sauvegarde / restauration JSON couvertes par des tests.",
       "Aucun compte, aucun réseau : toutes les données restent sur le téléphone."
     ],
-    "image": "/images/noc-sport-icon.svg",
+    "image": "/images/logos/noc-sport.webp",
     "accent": "#1f0d12",
     "links": {}
   },
@@ -866,7 +983,7 @@
       "Rappel de pilule avec action directe depuis la notification et relance automatique.",
       "Calcul du cycle couvert par des tests unitaires."
     ],
-    "image": "/images/mon-cycle-icon.svg",
+    "image": "/images/logos/mon-cycle.webp",
     "accent": "#2a1418",
     "links": {}
   },
@@ -891,7 +1008,7 @@
       "Tout reste sur le téléphone, sans compte ni réseau.",
       "Logique des alarmes (prochaine occurrence, répétitions) couverte par des tests."
     ],
-    "image": "/images/mon-horloge-icon.svg",
+    "image": "/images/logos/mon-horloge.webp",
     "accent": "#24101a",
     "links": {}
   },
@@ -916,7 +1033,7 @@
       "Données et photos uniquement sur le téléphone, hors ligne, sans compte.",
       "Recherche dans tous les champs, étiquettes et notes."
     ],
-    "image": "/images/mon-inventaire-icon.svg",
+    "image": "/images/logos/mon-inventaire.webp",
     "accent": "#2a1418",
     "links": {}
   },
@@ -941,7 +1058,7 @@
       "Musique et sons générés par le navigateur : aucun fichier audio.",
       "Une seule base de code pour le web (PWA hors ligne) et l'APK Android."
     ],
-    "image": "/images/vampire-alchemist-icon.svg",
+    "image": "/images/logos/vampire-alchemist.webp",
     "accent": "#1a0a0e",
     "links": {}
   },
@@ -966,38 +1083,9 @@
       "L'état de l'autre visible sans ouvrir l'app : widget d'écran d'accueil et notification épinglée.",
       "Aucun secret dans le code : identifiants Supabase et compte de service Firebase restent hors du dépôt."
     ],
-    "image": "/images/mon-amour-icon.svg",
+    "image": "/images/logos/mon-amour.webp",
     "accent": "#3b1f1a",
     "links": {}
-  },
-  {
-    "id": "qcm-bnssa",
-    "category": "dev-web",
-    "title": "QCM BNSSA Trainer",
-    "tagline": "Plateforme d'entraînement à l'épreuve théorique du BNSSA",
-    "year": "2025",
-    "status": "En ligne · référentiel BNSSA",
-    "context": "Le BNSSA (Brevet National de Sécurité et de Sauvetage Aquatique) commence par une épreuve théorique chronométrée. Il faut pouvoir s'y entraîner dans des conditions proches de l'examen, pas seulement relire un cours.",
-    "solution": "Site HTML/CSS/JavaScript générant 40 questions aléatoires parmi 180+, réparties en 6 catégories, avec chronomètre de 40 minutes, correction automatique (feedback visuel vert/rouge) et page de révision des notions clés.",
-    "stack": [
-      "HTML5",
-      "CSS3",
-      "JavaScript",
-      "JSON"
-    ],
-    "impact": [
-      "Entraînement en conditions réelles : 40 questions tirées au hasard parmi 180+, chrono de 40 minutes.",
-      "Correction immédiate en vert/rouge, sur 6 catégories de questions.",
-      "Page de révision des notions clés pour combler les lacunes.",
-      "Site maintenu : un bandeau prévient que le BNSSA est remplacé par le SSA au 1er octobre 2026 et que le contenu reste basé sur l'ancien référentiel."
-    ],
-    "image": "/images/qcm-bnssa-icon.svg",
-    "accent": "#2563eb",
-    "screenshot": "/images/projets/qcm.jpg",
-    "links": {
-      "demo": "https://qcm-bnssa.vercel.app/",
-      "code": "https://github.com/justinecombeaubts/qcm-bnssa"
-    }
   },
   {
     "id": "le-chat-ivre",
@@ -1021,7 +1109,7 @@
       "Consentement cookies avant tout chargement de Google Maps, mentions légales et confidentialité en place.",
       "Site en ligne, pensé pour le mobile : carte, galerie, réservation et itinéraire au même endroit."
     ],
-    "image": "/images/le-chat-ivre-icon.svg",
+    "image": "/images/logos/le-chat-ivre.webp",
     "accent": "#0a5c5c",
     "screenshot": "/images/projets/chat.jpg",
     "links": {
@@ -1050,7 +1138,7 @@
       "Ajout, modification et suppression partagés instantanément avec toute la famille, sur n'importe quel appareil.",
       "« Mon frigo » : des idées de recettes à partir de ce qu'on a sous la main."
     ],
-    "image": "/images/recettes-famille-icon.svg",
+    "image": "/images/logos/recettes-famille.webp",
     "accent": "#b75d39",
     "screenshot": "/images/projets/recettes.jpg",
     "featured": true,
