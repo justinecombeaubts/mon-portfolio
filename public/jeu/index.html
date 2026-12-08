@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#3a1016">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,300;1,400&family=JetBrains+Mono:wght@400&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=4">
+  <link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
   <main id="app">
@@ -22,6 +22,7 @@
 
       <section id="titre" class="panneau">
         <p class="sur">10 jours, 10 projets IA · Jour 9</p>
+        <img class="titre-noxi" src="noxi.png?v=5" alt="Noxi, le bébé dragon narrateur">
         <h1>Justine<br><em>Quest</em></h1>
         <p>Le CV de Justine Combeau, développeuse Web &amp; IA / Automation, en <strong>10 niveaux</strong>.<br>Ramasse les gemmes de compétence, écrase les bugs, et Noxi te raconte la suite.</p>
         <button id="jouer" class="btn">Jouer ▸</button>
@@ -30,7 +31,7 @@
       </section>
 
       <section id="dialogue" class="panneau bas" hidden>
-        <canvas id="portrait" width="12" height="12"></canvas>
+        <img id="portrait" src="noxi.png?v=5" alt="Noxi, le bébé dragon narrateur">
         <div>
           <p class="nom">Noxi <small id="source"></small></p>
           <p id="dialogue-titre" class="sur"></p>
@@ -43,7 +44,7 @@
       <section id="final" class="panneau" hidden>
         <p class="sur">Fin de la partie · Rang <strong id="rang-lettre"></strong> · <span id="rang-titre"></span></p>
         <h1>Recrute-moi<br><em>en alternance</em></h1>
-        <p id="final-texte" class="bulle"></p>
+        <div class="final-noxi"><img src="noxi.png?v=5" alt=""><p id="final-texte" class="bulle"></p></div>
         <ul class="cv">
           <li>Développeuse Web &amp; IA / Automation · Node.js, React, Supabase, GitHub Actions, Make, n8n, API LLM</li>
           <li>Bachelor 3 IA &amp; Automation · Digital Campus Paris · BTS Informatique Développement</li>
@@ -63,6 +64,6 @@
       <button data-touche="saut" class="saut" aria-label="Sauter">⤒</button>
     </nav>
   </main>
-  <script type="module" src="jeu.js?v=4"></script>
+  <script type="module" src="jeu.js?v=5"></script>
 </body>
 </html>

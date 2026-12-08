@@ -1,5 +1,5 @@
 // Justine Quest : moteur de plateforme minimal (canvas 384×208, pixel art dessiné en code).
-import { NIVEAUX, TILE, G, SAUT, genererNiveau, rang, remplir } from './niveaux.js?v=4';
+import { NIVEAUX, TILE, G, SAUT, genererNiveau, rang, remplir } from './niveaux.js?v=5';
 
 const $ = (s) => document.querySelector(s);
 const cv = $('#jeu'), ctx = cv.getContext('2d');
@@ -22,7 +22,6 @@ function sprite(g, rows, x, y, flip = false) {
     g.fillStyle = PAL[c]; g.fillRect(Math.round(x + (flip ? row.length - 1 - i : i)), Math.round(y + j), 1, 1);
   }));
 }
-sprite($('#portrait').getContext('2d'), NOXI, 0, 0);
 
 // ---------- Entrées ----------
 const touches = { gauche: false, droite: false, saut: false };
