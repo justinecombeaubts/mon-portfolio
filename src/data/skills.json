@@ -3,7 +3,7 @@
     "category": "Développement Web",
     "icon": "code-2",
     "items": [
-      { "name": "HTML5 / CSS3", "level": "projet", "proof": ["Route 35", "Le Chat Ivre", "Les recettes de maman", "QCM BNSSA", "Formes C.B."] },
+      { "name": "HTML5 / CSS3", "level": "projet", "proof": ["Route 35", "Le Chat Ivre", "Les recettes de maman", "Agenda des sorties"] },
       { "name": "JavaScript", "level": "projet", "proof": ["Route 35", "Agenda des sorties", "Les recettes de maman"] },
       { "name": "Node.js / Express / API REST", "level": "projet", "proof": ["ColibrIA", "Agenda des sorties", "Suivi Clash of Clans", "Les recettes de maman"] },
       { "name": "SQL / PostgreSQL", "level": "projet", "proof": ["Agenda des sorties", "Suivi Clash of Clans", "Le Chat Ivre"] },
@@ -18,9 +18,9 @@
     "items": [
       { "name": "GitHub Actions (cron)", "level": "projet", "proof": ["Suivi Clash of Clans", "ColibrIA"] },
       { "name": "Make / Zapier", "level": "projet", "proof": ["Atelier Terre & Feu", "Alertes Dealabs", "ColibrIA (v1)"] },
-      { "name": "Prompt engineering", "level": "projet", "proof": ["ColibrIA", "Assistant Marketing IA"] },
-      { "name": "API LLM (OpenAI, Gemini, Claude)", "level": "projet", "proof": ["ColibrIA", "Assistant Marketing IA", "EduStudy Hub"] },
-      { "name": "Sortie structurée & garde-fous IA", "level": "projet", "proof": ["ColibrIA", "Assistant Marketing IA", "EduStudy Hub"] },
+      { "name": "Prompt engineering", "level": "projet", "proof": ["ColibrIA", "DataLab", "NoXi Insights"] },
+      { "name": "API LLM (OpenAI, Gemini, Claude)", "level": "projet", "proof": ["ColibrIA", "Veille & Co", "NoXi Tracker", "EduStudy Hub"] },
+      { "name": "Sortie structurée & garde-fous IA", "level": "projet", "proof": ["ColibrIA", "DataLab", "NoXi Tracker", "EduStudy Hub"] },
       { "name": "Supabase (Postgres, RLS, Auth)", "level": "projet", "proof": ["Suivi Clash of Clans", "Le Chat Ivre", "EduStudy Hub", "Mon Amour"] },
       { "name": "n8n", "level": "projet", "proof": ["Atelier Terre & Feu", "Bachelor IA & Automation"] },
       { "name": "Choix d'outil & RGPD (hébergement, sous-traitants)", "level": "projet", "proof": ["Atelier Terre & Feu"] }
@@ -31,10 +31,9 @@
     "icon": "terminal",
     "items": [
       { "name": "Git / GitHub", "level": "projet", "proof": ["Tous les projets"] },
-      { "name": "Vercel (déploiement, serverless, Blob)", "level": "projet", "proof": ["Route 35", "Les recettes de maman", "Agenda des sorties", "Analist"] },
-      { "name": "Python (Pandas, Streamlit)", "level": "projet", "proof": ["Assistant Marketing IA"] },
+      { "name": "Vercel (déploiement, serverless, Blob)", "level": "projet", "proof": ["Route 35", "Les recettes de maman", "Agenda des sorties", "NoXi Tracker"] },
       { "name": "Kotlin / Jetpack Compose (Android)", "level": "projet", "proof": ["NocSport", "Mon Amour", "Mon Cycle", "Mon Horloge", "Mon Inventaire"] },
-      { "name": "Capacitor / PWA (Android)", "level": "projet", "proof": ["The Vampire's Alchemist"] }
+      { "name": "Capacitor / PWA (Android)", "level": "projet", "proof": ["Agenda des sorties"] }
     ]
   },
   {
@@ -42,7 +41,7 @@
     "icon": "palette",
     "items": [
       { "name": "UI / UX mobile-first", "level": "projet", "proof": ["Route 35", "Les recettes de maman"] },
-      { "name": "Identité visuelle", "level": "projet", "proof": ["Le Chat Ivre", "Formes C.B.", "Ce portfolio"] },
+      { "name": "Identité visuelle", "level": "projet", "proof": ["Le Chat Ivre", "Ce portfolio"] },
       { "name": "Canva / CapCut", "level": "perso", "proof": ["Contenus réseaux sociais"] }
     ]
   }

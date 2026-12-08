@@ -1150,38 +1150,6 @@
     }
   },
   {
-    "id": "vampire-alchemist",
-    "category": "mobile",
-    "title": "The Vampire's Alchemist",
-    "tagline": "Jeu de fusion façon Little Alchemy en univers gothique, PWA et APK Android",
-    "year": "2026",
-    "status": "Jeu (PWA + APK Android)",
-    "context": "Créer un jeu complet de A à Z, du contenu au son, jouable sur téléphone et hors ligne, sans aucune dépendance.",
-    "solution": "Jeu en HTML, CSS et JavaScript sans dépendance : on fusionne deux éléments pour en découvrir un nouveau. 305 éléments et 415 recettes en 10 catégories, 8 rangs, grimoire, indices en deux temps, contrôles tactiles (appui long puis glisser). Musique gothique composée en temps réel avec la Web Audio API, jamais deux fois la même. PWA installable et hors ligne, empaquetée en APK avec Capacitor ; un script vérifie avant chaque build qu'aucune recette n'est en double et que chaque élément reste atteignable.",
-    "stack": [
-      "JavaScript",
-      "HTML / CSS",
-      "Web Audio API",
-      "PWA (service worker)",
-      "Capacitor (Android)"
-    ],
-    "impact": [
-      "305 éléments et 415 recettes, tous atteignables : vérifié automatiquement avant chaque build.",
-      "Musique et sons générés par le navigateur : aucun fichier audio.",
-      "Une seule base de code pour le web (PWA hors ligne) et l'APK Android."
-    ],
-    "image": "/images/logos/vampire-alchemist.webp",
-    "accent": "#711f23",
-    "links": {},
-    "palette": {
-      "a": "#55181a",
-      "b": "#190708",
-      "line": "#c6a6a7",
-      "node": "#140606",
-      "ink": "#dbc7c8"
-    }
-  },
-  {
     "id": "mon-amour",
     "category": "mobile",
     "title": "Mon Amour",
