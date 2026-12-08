@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Justine Combeau · Le CV jouable</title>
+  <meta name="description" content="Le CV de Justine Combeau, développeuse Web & IA / Automation, en mini-jeu vidéo rétro. Une IA narratrice commente chaque niveau.">
+  <meta name="theme-color" content="#0e0f13">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="app">
+    <header id="hud" hidden>
+      <span id="hud-niveau"></span>
+      <span id="hud-stats"></span>
+    </header>
+    <div id="ecran">
+      <canvas id="jeu" width="384" height="208"></canvas>
+
+      <section id="titre" class="panneau">
+        <p class="sur">10 jours, 10 projets IA · Jour 9</p>
+        <h1>Justine<br><em>Quest</em></h1>
+        <p>Le CV de Justine Combeau, développeuse Web &amp; IA / Automation, en <strong>10 niveaux</strong>.<br>Ramasse les gemmes de compétence, écrase les bugs, et Noxi te raconte la suite.</p>
+        <button id="jouer" class="btn">▶ Jouer</button>
+        <button id="presse" class="lien">Pressé·e ? Voir directement le CV</button>
+        <p class="aide">Clavier : ← → (ou Q D) pour bouger, Espace / ↑ / Z pour sauter · Mobile : boutons à l'écran</p>
+      </section>
+
+      <section id="dialogue" class="panneau bas" hidden>
+        <canvas id="portrait" width="12" height="12"></canvas>
+        <div>
+          <p class="nom">Noxi <small id="source"></small></p>
+          <p id="dialogue-titre" class="sur"></p>
+          <p id="dialogue-texte"></p>
+          <p id="dialogue-stats" class="stats"></p>
+          <button id="suivant" class="btn">Niveau suivant ▶</button>
+        </div>
+      </section>
+
+      <section id="final" class="panneau" hidden>
+        <p class="sur">Fin de la partie · Rang <strong id="rang-lettre"></strong> · <span id="rang-titre"></span></p>
+        <h1>Recrute-moi<br><em>en alternance</em></h1>
+        <p id="final-texte" class="bulle"></p>
+        <ul class="cv">
+          <li>💜 Développeuse Web &amp; IA / Automation · Node.js, React, Supabase, GitHub Actions, Make, n8n, API LLM</li>
+          <li>🎓 Bachelor 3 IA &amp; Automation · Digital Campus Paris · BTS Informatique Développement</li>
+          <li>📅 Alternance 3 jours en entreprise / 2 jours à l'école · disponible immédiatement · Paris</li>
+        </ul>
+        <div class="liens">
+          <a class="btn" href="https://mon-portfolio-justine-combeau.vercel.app" target="_blank" rel="noopener">Portfolio</a>
+          <a class="btn alt" href="https://github.com/justinecombeaubts" target="_blank" rel="noopener">GitHub</a>
+        </div>
+        <button id="rejouer" class="lien">↺ Rejouer</button>
+      </section>
+    </div>
+    <nav id="manette" hidden>
+      <button data-touche="gauche" aria-label="Gauche">◀</button>
+      <button data-touche="droite" aria-label="Droite">▶</button>
+      <button data-touche="saut" class="saut" aria-label="Sauter">⤒</button>
+    </nav>
+  </main>
+  <script type="module" src="jeu.js"></script>
+</body>
+</html>

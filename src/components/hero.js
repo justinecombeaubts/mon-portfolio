@@ -22,6 +22,7 @@ export function renderHero() {
         </p>
         <div class="hero-actions intro" style="--delay:240ms">
           <a href="#projets" class="btn btn-outline">Découvrir mes projets ${icon('arrow', { size: 16 })}</a>
+          <a href="/jeu/" class="btn btn-outline">🎮 Jouer à mon CV</a>
           <a href="#contact" class="link-underline">Me contacter</a>
         </div>
         <ul class="hero-meta intro" style="--delay:320ms">

@@ -1,0 +1,43 @@
+* { box-sizing: border-box; margin: 0; }
+:root { --fond: #0e0f13; --violet: #8b5cf6; --orange: #ffb347; --creme: #f5efe6; }
+html, body { height: 100%; background: var(--fond); color: var(--creme); font: 22px/1.25 'VT323', monospace; overscroll-behavior: none; }
+body { display: grid; place-items: center; background: radial-gradient(circle at 20% 10%, #3b1f5e55, transparent 50%), radial-gradient(circle at 80% 90%, #ffb34722, transparent 45%), var(--fond); }
+#app { width: min(100vw, 1100px); padding: 8px; }
+#hud[hidden] { display: none; }
+#hud { display: flex; justify-content: space-between; gap: 8px; font: 10px/1.6 'Press Start 2P', monospace; padding: 6px 4px; color: var(--orange); }
+#ecran { position: relative; aspect-ratio: 384 / 208; width: 100%; border: 3px solid #2a1b45; border-top: 4px solid var(--orange); background: #120c22; overflow: hidden; }
+#jeu { width: 100%; height: 100%; image-rendering: pixelated; display: block; }
+.panneau { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 16px; text-align: center; background: #0e0f13e6; }
+.panneau[hidden] { display: none; }
+h1 { font: 28px/1.3 'Press Start 2P', monospace; }
+h1 em { font-style: normal; color: var(--orange); }
+.sur { font: 9px/1.6 'Press Start 2P', monospace; color: #c4b5fd; text-transform: uppercase; }
+.btn { font: 12px 'Press Start 2P', monospace; background: var(--orange); color: #1a1030; border: 0; padding: 12px 18px; box-shadow: 4px 4px 0 #7c3aed; cursor: pointer; text-decoration: none; display: inline-block; }
+.btn:active { transform: translate(2px, 2px); box-shadow: 2px 2px 0 #7c3aed; }
+.btn.alt { background: var(--violet); color: #fff; box-shadow: 4px 4px 0 var(--orange); }
+.lien { background: none; border: 0; color: #c4b5fd; font: inherit; text-decoration: underline; cursor: pointer; }
+.aide { font-size: 17px; color: #a1a1aa; }
+.bas { top: auto; height: auto; flex-direction: row; align-items: flex-start; text-align: left; border-top: 3px solid var(--violet); gap: 14px; }
+#portrait { width: 72px; height: 72px; image-rendering: pixelated; background: #2a1b45; border: 3px solid var(--orange); flex: none; }
+.nom { font: 11px 'Press Start 2P', monospace; color: var(--orange); }
+.nom small { font: 16px 'VT323', monospace; color: #a1a1aa; }
+#dialogue-texte { margin: 6px 0; min-height: 2.5em; }
+.stats { color: #c4b5fd; font-size: 18px; margin-bottom: 8px; }
+.bulle { max-width: 760px; color: #e9d5ff; }
+.cv { list-style: none; padding: 0; max-width: 820px; text-align: left; font-size: 19px; }
+.liens { display: flex; gap: 14px; flex-wrap: wrap; justify-content: center; }
+#manette { display: flex; justify-content: space-between; gap: 10px; padding: 12px 4px; user-select: none; -webkit-user-select: none; }
+#manette[hidden] { display: none; }
+#manette button { width: 72px; height: 72px; font-size: 28px; border: 0; background: #2a1b45; color: var(--creme); box-shadow: 0 4px 0 #7c3aed; touch-action: none; }
+#manette .saut { margin-left: auto; background: var(--orange); color: #1a1030; }
+@media (max-width: 700px) {
+  html, body { font-size: 17px; }
+  h1 { font-size: 17px; }
+  .btn { font-size: 10px; padding: 10px 12px; }
+  .cv, .aide { font-size: 15px; }
+  #portrait { width: 48px; height: 48px; }
+  /* sur mobile, les écrans texte sortent du cadre du jeu pour rester lisibles */
+  #ecran:has(.panneau:not([hidden]):not(.bas)) { aspect-ratio: auto; min-height: 70vh; }
+  #ecran:has(.panneau:not([hidden]):not(.bas)) #jeu { position: absolute; inset: 0; }
+  .bas { position: absolute; }
+}
