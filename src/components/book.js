@@ -25,6 +25,7 @@ export function renderBook() {
         <div class="book-actions reveal">
           <button type="button" class="btn btn-solid" data-book-open aria-haspopup="dialog">${icon('book', { size: 16 })} Lire le prologue et le chapitre 1</button>
           <a href="${DISCORD_SERVER.href}" target="_blank" rel="noopener" class="btn btn-outline" aria-label="Rejoindre le serveur Discord ${DISCORD_SERVER.name}"><i class="fab fa-discord" aria-hidden="true"></i> Rejoindre ${DISCORD_SERVER.name.split(' ~')[0]}</a>
+          <a href="https://www.amazon.fr/dp/B0HTQJN3W2" target="_blank" rel="noopener" class="btn btn-outline" aria-label="Acheter Séléna ~ Captive de la tempête ~ sur Amazon (nouvel onglet)">Acheter mon livre</a>
         </div>
         <p class="book-hobbies reveal">Et aussi : lecture, jeux vidéo, sport, dessin.</p>
       </div>
