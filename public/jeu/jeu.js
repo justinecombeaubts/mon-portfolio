@@ -1,5 +1,5 @@
 // Justine Quest : moteur de plateforme minimal (canvas 384×208, pixel art dessiné en code).
-import { NIVEAUX, TILE, G, SAUT, genererNiveau, rang, remplir } from './niveaux.js';
+import { NIVEAUX, TILE, G, SAUT, genererNiveau, rang, remplir } from './niveaux.js?v=4';
 
 const $ = (s) => document.querySelector(s);
 const cv = $('#jeu'), ctx = cv.getContext('2d');
@@ -28,13 +28,13 @@ sprite($('#portrait').getContext('2d'), NOXI, 0, 0);
 const touches = { gauche: false, droite: false, saut: false };
 const MAP = { ArrowLeft: 'gauche', KeyA: 'gauche', KeyQ: 'gauche', ArrowRight: 'droite', KeyD: 'droite', Space: 'saut', ArrowUp: 'saut', KeyW: 'saut', KeyZ: 'saut' };
 addEventListener('keydown', (e) => {
-  if (MAP[e.code] && etat === 'jeu') { touches[MAP[e.code]] = true; e.preventDefault(); }
+  if (MAP[e.code] && etat === 'jeu') { if (MAP[e.code] === 'saut' && !e.repeat) joueur.tampon = 8; touches[MAP[e.code]] = true; e.preventDefault(); }
   if (e.code === 'Enter' && etat === 'dialogue' && !$('#suivant').disabled) $('#suivant').click();
 });
 addEventListener('keyup', (e) => { if (MAP[e.code]) touches[MAP[e.code]] = false; });
 document.querySelectorAll('#manette button').forEach((b) => {
   const k = b.dataset.touche;
-  b.addEventListener('pointerdown', (e) => { e.preventDefault(); touches[k] = true; });
+  b.addEventListener('pointerdown', (e) => { e.preventDefault(); touches[k] = true; if (k === 'saut' && joueur) joueur.tampon = 8; });
   for (const ev of ['pointerup', 'pointerleave', 'pointercancel']) b.addEventListener(ev, () => { touches[k] = false; });
 });
 const tactile = matchMedia('(pointer: coarse)').matches;
@@ -53,7 +53,7 @@ function chargerNiveau(i) {
   $('#hud-niveau').textContent = `Niv. ${i + 1}/${NIVEAUX.length} · ${NIVEAUX[i].titre}`;
   majHud();
 }
-function respawn() { joueur = { x: carte.depart.x * TILE, y: carte.depart.y * TILE - 2, vx: 0, vy: 0, sol: false, dir: 1, inv: 60 }; cam = 0; }
+function respawn() { joueur = { x: carte.depart.x * TILE, y: carte.depart.y * TILE - 2, vx: 0, vy: 0, sol: false, dir: 1, inv: 60, tampon: 0, coyote: 0 }; cam = 0; }
 function majHud() { $('#hud-stats').textContent = `◆ ${stats.gemmes}/${stats.total}  ✖ ${stats.bugs}`; }
 
 const solide = (tx, ty) => tx >= 0 && tx < carte.w && ty >= 0 && ty < carte.h && carte.tiles[ty * carte.w + tx] > 0;
@@ -71,8 +71,10 @@ function update() {
   const ax = (touches.droite ? 1 : 0) - (touches.gauche ? 1 : 0);
   j.vx = ax ? Math.max(-VMAX, Math.min(VMAX, j.vx + ax * 0.3)) : j.vx * 0.7;
   if (ax) j.dir = ax;
-  if (touches.saut && j.sol) { j.vy = SAUT; j.sol = false; }
-  if (!touches.saut && j.vy < -2) j.vy = -2; // saut court si on relâche
+  // saut toujours complet ; tampon (appui juste avant d'atterrir) et petit délai après le bord
+  if (j.tampon > 0) j.tampon--;
+  if (j.sol) j.coyote = 6; else if (j.coyote > 0) j.coyote--;
+  if (j.tampon > 0 && j.coyote > 0) { j.vy = SAUT; j.sol = false; j.tampon = 0; j.coyote = 0; }
   j.vy = Math.min(j.vy + G, 7);
   j.x += j.vx;
   let c = collision(j.x, j.y, PW, PH);
@@ -81,6 +83,7 @@ function update() {
   j.y += j.vy; j.sol = false;
   c = collision(j.x, j.y, PW, PH);
   if (c) { if (j.vy > 0) { j.y = c.ty * TILE - PH; j.sol = true; } else j.y = (c.ty + 1) * TILE; j.vy = 0; }
+  if (!j.sol && j.vy >= 0 && collision(j.x, j.y + 1, PW, PH)) j.sol = true; // posé sur le sol
   if (j.inv) j.inv--;
   if (j.y > carte.h * TILE) return chute('Oups, dans le trou !');
 

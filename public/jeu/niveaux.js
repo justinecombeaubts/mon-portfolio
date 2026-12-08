@@ -33,6 +33,8 @@ export const NIVEAUX = [
 ];
 
 export const TILE = 16, HAUTEUR = 13, SOL = 11, PLATEFORME = 8;
+// Physique (px par image à 60 i/s) : hauteur de saut = SAUT² / 2G, environ 57 px, soit 3,5 cases.
+export const G = 0.35, SAUT = -6.3;
 
 // Générateur pseudo-aléatoire déterministe (mulberry32).
 export function rng(seed) {
@@ -60,7 +62,7 @@ export function genererNiveau(n) {
     const x0 = cols.length;
     if (s === 'trou') { cols.push({ sol: false, bloc: 0 }, { sol: false, bloc: 0 }); sol(3); }
     else if (s === 'marche') { sol(2); const h = 1 + Math.floor(r() * 2); cols.push({ sol: true, bloc: h }, { sol: true, bloc: h }); sol(2); }
-    else if (s === 'plateforme') { sol(7); plateformes.push({ x: x0 + 2, y: PLATEFORME, l: 3 }); gemmes.push({ x: x0 + 3, y: PLATEFORME - 1 }); }
+    else if (s === 'plateforme') { sol(7); plateformes.push({ x: x0 + 1, y: PLATEFORME, l: 4 }); gemmes.push({ x: x0 + 3, y: PLATEFORME - 1 }); }
     else { sol(6); if (bugsPlaces < maxBugs) { bugs.push({ x: x0 + 1, xmin: x0 + 1, xmax: x0 + 5 }); bugsPlaces++; } }
   }
   sol(10);
